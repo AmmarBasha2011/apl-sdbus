@@ -1,0 +1,20 @@
+{
+  "name": "sdbus",
+  "package": "sdbus",
+  "version": "1.0.0",
+  "title": "مكتبة sdbus — مكتبة sdbus للغة APL للغة APL",
+  "description": "مكتبة sdbus للغة APL. كلمات عربية للغة APL تلف حزمة sdbus.",
+  "entry": "sdbus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sdbus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sdbus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sdbus"
+}
