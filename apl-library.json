@@ -3,7 +3,7 @@
  "package": "sdbus",
  "version": "1.0.0",
  "title": "مكتبة sdbus للغة APL",
- "description": "مكتبة sdbus للغة APL. كلمات عربية للغة APL تلف حزمة sdbus.",
+ "description": "التواصل عبر D-Bus في لينكس بأسماء عربية: الوكيل والأخطاء.",
  "entry": "sdbus_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
